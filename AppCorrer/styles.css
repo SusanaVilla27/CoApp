@@ -1,0 +1,71 @@
+/* Estilos generales para simular un móvil */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background-color: #007bff; /* Azul brillante */
+    color: white;
+    padding: 20px 15px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    padding: 15px;
+}
+
+/* Estilos de los elementos del plan */
+.dia-entrenamiento {
+    background-color: white;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+.dia-entrenamiento.completado {
+    background-color: #d4edda; /* Verde claro para completado */
+    border-left: 5px solid #28a745;
+    opacity: 0.7;
+}
+
+.info-dia {
+    flex-grow: 1;
+}
+
+.info-dia h3 {
+    margin: 0 0 5px 0;
+    font-size: 1.1em;
+}
+
+.info-dia p {
+    margin: 0;
+    color: #555;
+    font-size: 0.9em;
+}
+
+/* Estilo para la casilla de verificación */
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-left: 10px;
+    cursor: pointer;
+    accent-color: #28a745; /* Color del checkmark */
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 0.8em;
+    color: #888;
+    margin-top: 20px;
+}
